@@ -1,0 +1,18 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="1" errors="0" time="6.373811">
+<testsuite name="specs\bank-reconciliation.spec.ts" timestamp="2026-05-18T19:01:19.961Z" hostname="chromium" tests="2" failures="0" skipped="1" time="5.214" errors="0">
+<testcase name="Bank Reconciliation - Basic Testing › should display bank transactions correctly" classname="specs\bank-reconciliation.spec.ts" time="5.214">
+<system-out>
+<![CDATA[Total rows in transactions grid: 1000
+]]>
+</system-out>
+</testcase>
+<testcase name="Bank Reconciliation - Basic Testing › live debugging session" classname="specs\bank-reconciliation.spec.ts">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
